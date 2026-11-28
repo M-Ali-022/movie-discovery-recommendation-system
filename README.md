@@ -138,51 +138,5 @@ cmake --build build
 
 The program finds the `data/` folder automatically by searching upward from the executable.
 
-### Real posters (optional)
-1. Get a free API key at https://www.omdbapi.com/apikey.aspx
-2. Save it as a single line in `data/omdb_key.txt` (this file is ignored by Git).
-3. Run the app. Posters are downloaded the first time a movie is shown and saved in `data/posters/`. After that they load from disk, even offline.
-
-Without a key, the application works normally and shows generated posters.
-
----
-
-## 6. Testing
-
-Each development phase has its own test program in `src/`. Phase 8 tests the whole system (122 checks); phase 1 tests the linear structures (40 checks).
-
-```bash
-# from the project root, in the MSYS2 UCRT64 shell
-g++ -std=c++17 -Wall -Wextra -Isrc \
-    src/AVLTree.cpp src/CSVParser.cpp src/Graph.cpp src/HashTable.cpp \
-    src/LinkedList.cpp src/Movie.cpp src/MovieAlgorithms.cpp \
-    src/MovieRecommendationSystem.cpp src/MovieStore.cpp src/Queue.cpp \
-    src/Stack.cpp src/StringUtils.cpp src/UserProfile.cpp \
-    src/test_phase8.cpp -o test_phase8.exe
-./test_phase8.exe
-```
-
-The other phases can be built with the tasks in `.vscode/tasks.json` (Terminal > Run Task in VS Code).
-
----
-
-## 7. Benchmark
-
-The **Benchmark** tab runs the same title lookups with three methods and times Merge Sort on the whole catalogue. Numbers depend on the computer, so run it a few times. On a typical run with 200 lookups, binary search and the AVL tree were roughly 8 to 10 times faster than linear search, which matches O(log n) against O(n).
-
----
-
-## 8. Group members
-
-| Name | Roll number | Responsible for |
-|---|---|---|
-| _Member 1_ | _xx-xxxx_ | _e.g. AVL tree, hash table_ |
-| _Member 2_ | _xx-xxxx_ | _e.g. graph, BFS/DFS, recommendations_ |
-| _Member 3_ | _xx-xxxx_ | _e.g. sorting, searching, benchmark_ |
-| _Member 4_ | _xx-xxxx_ | _e.g. user profiles, GUI_ |
-
----
-
-## 9. Data source
 
 Movie data comes from the public **IMDb 5000 Movie Dataset** (`movie_metadata.csv`). Posters, when enabled, are fetched from the OMDb API and cached locally. They are not stored in this repository.
