@@ -1,0 +1,105 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Build Phase 1 Tests",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-g",
+                "-Isrc",
+                "src/LinkedList.cpp",
+                "src/Stack.cpp",
+                "src/Queue.cpp",
+                "src/Movie.cpp",
+                "src/StringUtils.cpp",
+                "src/test_phase1.cpp",
+                "-o",
+                "test_phase1.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Build all Phase 1 source files and tests."
+        },
+        {
+            "type": "cppbuild",
+            "label": "Build Phase 2 Tests",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-g",
+                "-Isrc",
+                "src/CSVParser.cpp",
+                "src/LinkedList.cpp",
+                "src/Movie.cpp",
+                "src/MovieStore.cpp",
+                "src/Queue.cpp",
+                "src/Stack.cpp",
+                "src/StringUtils.cpp",
+                "src/test_phase2.cpp",
+                "-o",
+                "test_phase2.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "Build all Phase 2 source files and tests."
+        },
+        {
+            "type": "cppbuild",
+            "label": "Build Phase 8 Tests (MovieRecommendationSystem)",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-g",
+                "-Isrc",
+                "src/CSVParser.cpp",
+                "src/LinkedList.cpp",
+                "src/Movie.cpp",
+                "src/MovieStore.cpp",
+                "src/Queue.cpp",
+                "src/Stack.cpp",
+                "src/StringUtils.cpp",
+                "src/AVLTree.cpp",
+                "src/HashTable.cpp",
+                "src/Graph.cpp",
+                "src/MovieAlgorithms.cpp",
+                "src/UserProfile.cpp",
+                "src/MovieRecommendationSystem.cpp",
+                "src/test_phase8.cpp",
+                "-o",
+                "test_phase8.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "Build the MovieRecommendationSystem class and its tests."
+        }
+    ]
+}

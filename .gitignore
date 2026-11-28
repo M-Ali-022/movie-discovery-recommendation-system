@@ -1,0 +1,11 @@
+*.exe
+*.o
+gui/build/
+build/
+data/omdb_key.txt
+data/posters/
+data/catalogue.csv
+data/users/
+.vscode/settings.json
+*.zip
+.vs/
